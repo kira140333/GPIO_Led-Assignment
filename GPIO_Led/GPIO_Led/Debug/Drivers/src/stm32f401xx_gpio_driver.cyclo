@@ -1,0 +1,4 @@
+../Drivers/src/stm32f401xx_gpio_driver.c:11:6:GPIO_PeriClockControl	8
+../Drivers/src/stm32f401xx_gpio_driver.c:37:6:GPIO_Init	1
+../Drivers/src/stm32f401xx_gpio_driver.c:66:9:GPIO_ReadFromInputPin	1
+../Drivers/src/stm32f401xx_gpio_driver.c:73:6:GPIO_WriteToOutputPin	2

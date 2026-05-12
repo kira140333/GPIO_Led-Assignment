@@ -1,0 +1,4 @@
+../Drivers/src/stm32f401xx_gpio_driver.c:11:6:GPIO_PeriClockControl	16	static
+../Drivers/src/stm32f401xx_gpio_driver.c:37:6:GPIO_Init	24	static
+../Drivers/src/stm32f401xx_gpio_driver.c:66:9:GPIO_ReadFromInputPin	24	static
+../Drivers/src/stm32f401xx_gpio_driver.c:73:6:GPIO_WriteToOutputPin	16	static
